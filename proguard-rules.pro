@@ -30,6 +30,4 @@
     volatile <fields>;
 }
 
-# BouncyCastle (if used)
--keep class org.bouncycastle.** { *; }
--dontwarn org.bouncycastle.**
+

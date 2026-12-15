@@ -9,7 +9,6 @@ This module is part of VPN Gate Connector. See the repository-level notice: [../
 | SoftEther-Android-Module original code | this module | Apache-2.0 | [LICENSE](LICENSE) |
 | SoftEtherVPN_Stable | v4.44-9807-rtm (reference) | Apache-2.0 | [SoftEtherVPN_Stable/LICENSE](SoftEtherVPN_Stable/LICENSE) |
 | OpenSSL | 3.6.5 (`OPENSSL_VERSION_TEXT "OpenSSL 3.6.5 29 Sep 2026"`) | Apache-2.0 | [src/main/cpp/openssl/LICENSE.txt](src/main/cpp/openssl/LICENSE.txt), https://github.com/openssl/openssl (tag `openssl-3.6.5`) |
-| Bouncy Castle `bcprov-jdk18on` | 1.87 | Bouncy Castle Licence (MIT-style) | https://www.bouncycastle.org/licence.html |
 
 ## OpenSSL binaries (provenance)
 
