@@ -59,4 +59,6 @@ This project is under Apache License 2.0 ([LICENSE](LICENSE)) for all original c
 
 Third-party components retain their original licenses:
 * [**SoftEtherVPN**](https://github.com/SoftEtherVPN/SoftEtherVPN_Stable) under Apache License 2.0 (https://github.com/SoftEtherVPN/SoftEtherVPN_Stable/blob/master/LICENSE)
-* [**OpenSSL**](https://github.com/openssl/openssl) under Apache License 2.0 (https://github.com/openssl/openssl/blob/openssl-3.6.5/LICENSE.txt)
+* [**OpenSSL**](https://github.com/openssl/openssl) 3.6.5 under Apache License 2.0. See [src/main/cpp/openssl/LICENSE.txt](src/main/cpp/openssl/LICENSE.txt) and [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) (binary provenance / redistribution notes).
+
+For bundled component details (including prebuilt OpenSSL binaries and Bouncy Castle), see [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
