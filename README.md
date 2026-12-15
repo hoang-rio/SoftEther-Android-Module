@@ -53,6 +53,25 @@ Key reference files used:
 - `src/Cedar/Connection.c` — Data channel send/receive format
 - `src/Mayaqua/Network.c` — HTTP transport, PACK serialization, keepalive
 
+# OpenSSL binaries (provenance)
+
+Prebuilt `libssl.a` / `libcrypto.a` are committed under `src/main/jniLibs/<abi>/` (the canonical location used by `src/main/cpp/CMakeLists.txt`).
+
+- **OpenSSL version:** 3.6.5 (tag `openssl-3.6.5`, submodule `src/main/cpp/openssl`)
+- **Build script:** [`src/main/cpp/build-openssl-android.sh`](src/main/cpp/build-openssl-android.sh)
+- **ABIs:** `arm64-v8a`, `armeabi-v7a`, `x86`, `x86_64`
+- **NDK API level:** `ANDROID_API` (default `23`)
+- **Configure options (per script):** `-D__ANDROID_API__=$ANDROID_API -fPIC -static no-shared no-stdio no-tests` (+ `no-asm` for `arm64-v8a` and `x86`); then `make build_libs` and `make install_sw`, copied to `src/main/jniLibs/<abi>/`
+
+Example rebuild (requires Android NDK):
+
+```bash
+export ANDROID_NDK_ROOT=/path/to/android-ndk
+git submodule update --init --recursive
+./src/main/cpp/build-openssl-android.sh          # all ABIs
+# or: ./src/main/cpp/build-openssl-android.sh arm64-v8a
+```
+
 # LICENSE
 
 This project is under Apache License 2.0 ([LICENSE](LICENSE)) for all original code.
