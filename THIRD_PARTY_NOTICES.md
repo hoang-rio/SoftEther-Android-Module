@@ -6,7 +6,7 @@ This module is part of VPN Gate Connector. See the repository-level notice: [../
 
 | Component | Version / reference | License | Source / notice |
 |---|---|---|---|
-| SoftEther-Android-Module original code | this module | Apache-2.0 | [LICENSE](LICENSE) |
+| SoftEther-Android-Module original code | this module | GPLv3 | [LICENSE](LICENSE), [LICENSE.GPLv3.txt](LICENSE.GPLv3.txt) |
 | SoftEtherVPN_Stable (reference only, not bundled) | v4.44-9807-rtm | Apache-2.0 | https://github.com/SoftEtherVPN/SoftEtherVPN_Stable/blob/master/LICENSE |
 | OpenSSL | 3.6.5 (`OPENSSL_VERSION_TEXT "OpenSSL 3.6.5 29 Sep 2026"`) | Apache-2.0 | [src/main/cpp/openssl/LICENSE.txt](src/main/cpp/openssl/LICENSE.txt), https://github.com/openssl/openssl (tag `openssl-3.6.5`) |
 

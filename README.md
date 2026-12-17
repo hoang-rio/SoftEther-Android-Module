@@ -70,10 +70,12 @@ git submodule update --init --recursive
 
 # LICENSE
 
-This project is under Apache License 2.0 ([LICENSE](LICENSE)) for all original code.
+The original code in this module is distributed under **GPLv3** (see [LICENSE](LICENSE) and [LICENSE.GPLv3.txt](LICENSE.GPLv3.txt)).
 
-Third-party components retain their original licenses:
-* [**SoftEtherVPN**](https://github.com/SoftEtherVPN/SoftEtherVPN_Stable) under Apache License 2.0 (https://github.com/SoftEtherVPN/SoftEtherVPN_Stable/blob/master/LICENSE)
-* [**OpenSSL**](https://github.com/openssl/openssl) 3.6.5 under Apache License 2.0. See [src/main/cpp/openssl/LICENSE.txt](src/main/cpp/openssl/LICENSE.txt) and [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) (binary provenance / redistribution notes).
+This module is a protocol-compatible SoftEther VPN client implementation for Android. It was written for this project and references SoftEtherVPN_Stable only as an external protocol/behavior reference (not bundled as a submodule).
+
+Third-party components remain under their own licenses:
+* [**SoftEtherVPN**](https://github.com/SoftEtherVPN/SoftEtherVPN_Stable) (external reference only) — Apache License 2.0 (https://github.com/SoftEtherVPN/SoftEtherVPN_Stable/blob/master/LICENSE)
+* [**OpenSSL**](https://github.com/openssl/openssl) 3.6.5 — Apache License 2.0. See [src/main/cpp/openssl/LICENSE.txt](src/main/cpp/openssl/LICENSE.txt) and [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) (binary provenance / redistribution notes).
 
 For bundled component details (including prebuilt OpenSSL binaries), see [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
