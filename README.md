@@ -11,11 +11,7 @@ SoftEther-Android-Module for [vpngate-connector](https://github.com/hoang-rio/vp
 
 **TCP** connects via the SoftEther HTTPS/TLS channel on the server's SE-VPN TCP port.
 
-**UDP (RUDP)** V1 (RC4 + SHA1 key derivation) and V2 (ChaCha20-Poly1305 AEAD, 128-byte key, 12-byte IV + 16-byte Poly1305 MAC) are implemented and working. The client advertises `udp_acceleration_max_version=2` and falls back to V1 when the server only supports V1. See the [RUDP Implementation Plan](RUDP_IMPLEMENTATION_PLAN.md) for details.
-
-# Implementation Status
-
-For detailed progress tracking and future roadmap, see the [Implementation Plan](IMPLEMENTATION_PLAN.md).
+**UDP (RUDP)** V1 (RC4 + SHA1 key derivation) and V2 (ChaCha20-Poly1305 AEAD, 128-byte key, 12-byte IV + 16-byte Poly1305 MAC) are implemented and working. The client advertises `udp_acceleration_max_version=2` and falls back to V1 when the server only supports V1.
 
 # Authentication Methods
 
